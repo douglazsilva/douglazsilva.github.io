@@ -46,7 +46,7 @@
          skills_tools: 'Docker, CI/CD, Apache Kafka, Git, JUnit, Mockito, SonarQube, Scrum, User Experience',
          h_clients: 'Experiência com clientes',
          h_recognitions: 'Reconhecimentos',
-         rec_1: 'Professor Orientador - Programa Do Piauí para o Mundo 2026 - SEDUC-PI (2026)',
+         rec_1: 'Professor orientador da equipe finalista - Programa Do Piauí para o Mundo 2026 - SEDUC-PI (2026)',
          rec_2: 'Kotlin, Jetpack Compose e Inteligência Artificial'
       },
       en: {
@@ -91,7 +91,7 @@
          skills_tools: 'Docker, CI/CD, Apache Kafka, Git, JUnit, Mockito, SonarQube, Scrum, User Experience',
          h_clients: 'Client experience',
          h_recognitions: 'Recognitions',
-         rec_1: 'Faculty Advisor - Programa Do Piauí para o Mundo 2026 - SEDUC-PI (2026)',
+         rec_1: 'Faculty Advisor of the finalist team - Programa Do Piauí para o Mundo 2026 - SEDUC-PI (2026)',
          rec_2: 'Kotlin, Jetpack Compose and Artificial Intelligence'
       }
    };
