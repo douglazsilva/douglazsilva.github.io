@@ -17,10 +17,16 @@
    }
 
    function init() {
-      var intro = document.getElementById('intro');
-      if (intro) {
-         splitWords(intro);
+      if (window.siteI18n) {
+         window.siteI18n.init();
       }
+      var intro = document.getElementById('intro');
+      window.rebuildIntro = function () {
+         if (intro) {
+            splitWords(intro);
+         }
+      };
+      window.rebuildIntro();
       window.siteReady = true;
    }
 
