@@ -5,11 +5,11 @@
 
    var dict = {
       'pt-br': {
-         description: 'Desenvolvedor de Software | Java & Kotlin | Backend, Full Stack & Mobile | Android | Spring Boot | Angular.',
-         og_title: 'Douglaz Silva - Desenvolvedor de Software',
-         og_description: 'Desenvolvedor de Software | Java & Kotlin | Backend, Full Stack & Mobile | Android | Spring Boot | Angular.',
-         intro: 'Desenvolvedor de Software | Java & Kotlin | Backend, Full Stack & Mobile | Android | Spring Boot | Angular.',
-         about: 'Desenvolvedor de software com experiência na concepção e entrega de aplicações robustas no Backend, Web e Mobile. Atuei no desenvolvimento de microsserviços escaláveis, modernização de arquiteturas de sistemas e criação de ecossistemas nativos e cross-platform.',
+         description: 'Engenheiro de Software | Java & Kotlin | Backend, Full Stack & Mobile | Android | Spring Boot | Angular.',
+         og_title: 'Douglaz Silva - Engenheiro de Software',
+         og_description: 'Engenheiro de Software | Java & Kotlin | Backend, Full Stack & Mobile | Android | Spring Boot | Angular.',
+         intro: 'Engenheiro de Software | Java & Kotlin | Backend, Full Stack & Mobile | Android | Spring Boot | Angular.',
+         about: 'Engenheiro de software com experiência na concepção e entrega de aplicações robustas no Backend, Web e Mobile. Atuei no desenvolvimento de microsserviços escaláveis, modernização de arquiteturas de sistemas e criação de ecossistemas nativos e cross-platform.',
          h_about: 'Sobre',
          h_network: 'Contato',
          location: 'Teresina, Piauí, Brasil',
@@ -80,11 +80,11 @@
          rec_2: 'Kotlin, Jetpack Compose e Inteligência Artificial'
       },
       en: {
-         description: 'Software Developer | Java & Kotlin | Backend, Full Stack & Mobile | Android | Spring Boot | Angular.',
-         og_title: 'Douglaz Silva - Software Developer',
-         og_description: 'Software Developer | Java & Kotlin | Backend, Full Stack & Mobile | Android | Spring Boot | Angular.',
-         intro: 'Software Developer | Java & Kotlin | Backend, Full Stack & Mobile | Android | Spring Boot | Angular.',
-         about: 'Software developer with experience designing and delivering robust applications across Backend, Web and Mobile. I have worked on scalable microservices, modernizing system architectures and building native and cross-platform ecosystems.',
+         description: 'Software Engineer | Java & Kotlin | Backend, Full Stack & Mobile | Android | Spring Boot | Angular.',
+         og_title: 'Douglaz Silva - Software Engineer',
+         og_description: 'Software Engineer | Java & Kotlin | Backend, Full Stack & Mobile | Android | Spring Boot | Angular.',
+         intro: 'Software Engineer | Java & Kotlin | Backend, Full Stack & Mobile | Android | Spring Boot | Angular.',
+         about: 'Software engineer with experience designing and delivering robust applications across Backend, Web and Mobile. I have worked on scalable microservices, modernizing system architectures and building native and cross-platform ecosystems.',
          h_about: 'About',
          h_network: 'Network',
          location: 'Teresina, Piauí, Brazil',
