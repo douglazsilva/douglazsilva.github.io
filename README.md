@@ -12,11 +12,18 @@ Página única com: introdução, "About", contato, experiência profissional, p
 index.html            conteúdo e metadados
 css/main.css          estilos, animações e responsividade
 css/normalize.min.css reset de navegadores
+js/i18n.js            traduções PT-BR / EN e seletor de idioma
 js/main.js            animação de entrada (JavaScript vanilla)
 fonts/                Inter (WOFF2) + licença OFL
 img/                  logo e imagem de compartilhamento (Open Graph)
 scripts/check_html.py validação usada no CI
 ```
+
+## Idiomas
+
+O site oferece **português (pt-br)** e **inglês (en)** via botões `PT` / `EN` no topo. A escolha é salva em `localStorage`; na primeira visita, o idioma segue `navigator.language`. Todos os textos, `<html lang>`, `<title>` e metadados sociais são atualizados. Sem JavaScript, o site exibe a versão em português.
+
+Para adicionar ou alterar textos, edite os dois dicionários em `js/i18n.js` — o CI verifica se as chaves estão sincronizadas entre idiomas e presentes no HTML.
 
 ## Rodando localmente
 

@@ -20,9 +20,13 @@ class Checker(HTMLParser):
         self.h1 = 0
         self.meta = {}
         self.refs = []
+        self.i18n_keys = set()
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        for attr in ("data-i18n", "data-i18n-attr"):
+            if attr in attrs:
+                self.i18n_keys.add(attrs[attr])
         if tag not in VOID:
             self.stack.append(tag)
         if tag == "h1":
@@ -64,6 +68,19 @@ def main():
         target = (ROOT / ref.split("?")[0].split("#")[0]).resolve()
         if not target.is_file():
             checker.errors.append(f"arquivo referenciado não existe: {ref}")
+
+    i18n = (ROOT / "js" / "i18n.js").read_text(encoding="utf-8")
+    blocks = {}
+    for lang in ("'pt-br'", "en"):
+        start = i18n.index(lang + ": {")
+        end = i18n.index("\n      }", start)
+        body = i18n[start:end].split("{", 1)[1]
+        blocks[lang] = set(re.findall(r"^\s*([a-z0-9_]+):", body, re.M))
+    if blocks["'pt-br'"] != blocks["en"]:
+        diff = blocks["'pt-br'"] ^ blocks["en"]
+        checker.errors.append("chaves de traducao divergentes: " + ", ".join(sorted(diff)))
+    for key in sorted(checker.i18n_keys - blocks["'pt-br'"]):
+        checker.errors.append(f"chave de traducao ausente: {key}")
 
     if checker.errors:
         for err in checker.errors:
